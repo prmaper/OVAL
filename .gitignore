@@ -1,0 +1,41 @@
+# Python/cache
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.ipynb_checkpoints/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local data and generated experiment outputs
+data/
+download/
+features/*
+!features/*.py
+image_feature/
+exp/
+checkpoints/
+lightning_logs/
+runs/
+outputs/
+*.ckpt
+*.pth
+*.pt
+!mapping_train.pt
+!mapping_test.pt
+*.npy
+*.npz
+
+# Generated analysis artifacts
+*.csv
+*.xlsx
+*.pdf
+*.png
+!img/*.png
+!img/*.jpg
+!img/*.jpeg
+

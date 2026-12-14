@@ -1,0 +1,33 @@
+timesteps: [0, 201]
+
+name: "${exp_setting}_OVAL_${brain_backbone}_${vision_backbone}_CLIP_MEG"
+
+models:
+  brain:
+    target: "base.eeg_backbone_meg.${brain_backbone}"
+    params:
+      c_num: 271
+      z_dim: ${z_dim}
+      timesteps: ${timesteps}
+
+data:
+  # Expected layout: data/things-meg/Preprocessed_data/sub-01/train.pt, test.pt, ...
+  data_dir: data/things-meg/Preprocessed_data
+  # Expected files: RN101_ogsv_train.pt, RN101_gpv_train.pt,
+  # RN101_ogsv_test.pt, RN101_gpv_test.pt
+  feature_dir: features/things-meg/RN101_guided
+  selected_ch: false
+  model_type: ${vision_backbone}
+  train_batch_size: 1024
+  val_batch_size: 200
+  test_batch_size: 200
+  train_avg: true
+  test_avg: true
+  timesteps: ${timesteps}
+
+train:
+  epoch: ${epoch}
+  optimizer: AdamW
+  lr: ${lr}
+
+save_dir: exp
