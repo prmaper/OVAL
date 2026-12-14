@@ -1,6 +1,6 @@
 # OVAL
 
-Reference implementation for **Object-Aware Visual Fusion and Image-Guided Adversarial Learning for Cross-Subject Brain-to-Image Retrieval**.
+Implementation of **Object-Aware Visual Fusion and Image-Guided Adversarial Learning for Cross-Subject Brain-to-Image Retrieval**.
 
 This release contains the EEG and MEG training/evaluation entry points, model and data code, and the OGSV/GPV image and feature-preparation scripts. Neural datasets, stimulus images, generated masks, cached features, pretrained weights, checkpoints, and experiment logs are not included.
 
@@ -65,7 +65,7 @@ U$^2$-Net mask generation itself uses the official pretrained U$^2$-Net implemen
 
 ## Training and evaluation
 
-This reference implementation follows the manuscript equations and settings. The reported scores have not been independently reproduced with this release.
+This implementation follows the manuscript equations and settings. The reported scores have not been independently reproduced with this release.
 
 Run one EEG LOSO pass:
 
@@ -91,4 +91,4 @@ Checkpoints and TensorBoard logs are written under `exp/`. Each LOSO fold select
 
 ## License
 
-This implementation builds on an existing brain-to-image retrieval framework. No license is currently included in this repository.
+No license is currently included in this repository.
