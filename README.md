@@ -89,6 +89,14 @@ bash run_seed.sh
 
 Checkpoints and TensorBoard logs are written under `exp/`. Each LOSO fold selects its checkpoint by source-subject validation Top-1 accuracy; the target subject is only used for final evaluation.
 
+## Acknowledgements and references
+
+We thank the authors of HyFI, ATM, and UBP for sharing their code. We consulted these implementations while developing OVAL and used the [preprocessed THINGS-EEG2 data](https://huggingface.co/datasets/Haitao999/things-eeg) released by the UBP authors.
+
+- **HyFI** - Jo et al. [HyFI: Hyperbolic Feature Interpolation for Brain-Vision Alignment](https://arxiv.org/abs/2603.22721). AAAI 2026. [Code](https://github.com/ku-milab/HyFI)
+- **ATM** - Li et al. [Visual Decoding and Reconstruction via EEG Embeddings with Guided Diffusion](https://arxiv.org/abs/2403.07721). NeurIPS 2024. [Code](https://github.com/ncclab-sustech/EEG_Image_decode)
+- **UBP** - Wu et al. [Bridging the Vision-Brain Gap with an Uncertainty-Aware Blur Prior](https://arxiv.org/abs/2503.04207). CVPR 2025. [Code](https://github.com/HaitaoWuTJU/Uncertainty-aware-Blur-Prior)
+
 ## License
 
 No license is currently included in this repository.
